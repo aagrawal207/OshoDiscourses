@@ -27,7 +27,7 @@ Settings, bookmarks, progress and stats can be included in your device's Android
 
 To learn which features and talks people use, and what to improve, the app sends anonymous usage data to [TelemetryDeck](https://telemetrydeck.com/privacy/), an analytics service based in the European Union.
 
-- **What is sent:** which features are used (for example playback, downloads, Smart Download, Smart Delete, DeNoise and its mode, transcripts, bookmarks and the sleep timer), the app's settings, which series and discourse is played, how long a talk is listened to, whether a download succeeded and how fast it was, whether an optional tip was bought, and general device details such as device model, screen size, system version, app version, language, region and time zone, accessibility settings such as text size, and whether the app was installed from Google Play.
+- **What is sent:** which features are used (for example playback, downloads, Smart Download, Smart Delete, DeNoise and its mode, transcripts, bookmarks, the sleep timer and the Home Screen widget), which sizes of the widget are on the Home Screen, the app's settings, which series and discourse is played, how long a talk is listened to, whether a download succeeded and how fast it was, whether an optional tip was bought, and general device details such as device model, screen size, system version, app version, language, region and time zone, accessibility settings such as text size, and whether the app was installed from Google Play.
 - **What is never sent:** your name, email, Google account, contacts or location; bookmark notes; what you type in search; transcript text; and the audio itself.
 - **How it is sent:** most use is counted on your device and sent as a summary about once a day, together with the talks you listened to.
 - **No identity:** the app uses a random identifier for this installation, which is hashed on the device before it is sent. The data is not linked to you, is not used to track you across apps or websites, and is not sold or used for advertising.
@@ -78,4 +78,4 @@ If you have questions about this privacy policy, open an issue at https://github
 
 ---
 
-Last updated: November 2026
+Last updated: December 2026
