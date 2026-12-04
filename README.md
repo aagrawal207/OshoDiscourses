@@ -34,7 +34,7 @@ transcript, and continue from your saved position next time.
 ## Read as you listen
 
 Open a transcript beside the player and follow the highlighted text. Original-language
-transcripts are available for **5,366 discourses in English and Hindi**.
+transcripts are available for **5,437 discourses in English and Hindi**.
 Search for a passage, change the text size, or tap a sentence to play from that point.
 
 <p align="center">
@@ -81,7 +81,7 @@ For an evening listen, set a countdown or stop at the end of the talk.
 | Playback speed | Choose a pace from 0.5× to 2×, with quick back and forward controls |
 | AirPlay | Listen through a compatible speaker or other AirPlay device |
 | iCloud sync | Carries progress, bookmarks, listening stats and transcript reading state between your devices |
-| Appearance | Light, dark or system appearance, with eight accent colors |
+| Appearance | Light, dark or system appearance, with nine accent colors |
 | Files access | Find downloaded recordings in the iOS Files app |
 
 ### On Apple Watch, iPad and CarPlay
@@ -102,7 +102,7 @@ For an evening listen, set a countdown or stop at the end of the talk.
 Every feature and discourse is available without a purchase.
 **Support Development** offers optional, one-time tips that unlock nothing.
 
-Osho Talks has no developer-operated server and no ads. Downloads and cached
+Osho Talks has no ads and no account. Its own server only hands out audio files and receives nothing about you. Downloads and cached
 transcripts stay on your device, and synced listening data uses your own iCloud
 account. Anonymous usage data, which you can turn off in Settings, shows which
 features and talks are used. Read the [privacy policy](PRIVACY.md).

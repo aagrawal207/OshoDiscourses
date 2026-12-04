@@ -1,22 +1,22 @@
 # Privacy Policy
 
-**Osho Talks** has no developer-operated servers and includes no advertising or tracking SDKs. It sends anonymous usage data, described below, which you can turn off. The developer never receives anything that identifies you.
+**Osho Talks** has no accounts and includes no advertising or tracking SDKs. Its one developer-operated server only hands out audio files, as described below, and receives nothing that identifies you. It sends anonymous usage data, described below, which you can turn off. The developer never receives anything that identifies you.
 
 ## What the app does
 
-- Downloads audio files from oshoworld.com or an Internet Archive mirror to your device
+- Downloads audio files from our own copy on Cloudflare, from oshoworld.com or from an Internet Archive mirror to your device
 - Fetches discourse transcripts from GitHub, or from the jsDelivr CDN when GitHub cannot be reached, and caches them on your device
 - Checks about once a day for a newer list of talks and downloads it from GitHub, or from the jsDelivr CDN when GitHub cannot be reached
 - Optionally translates a transcript on your device with Apple Translation and creates narration using a system voice
 - Stores your settings, bookmarks, and playback progress on your device
-- Syncs your playback progress, bookmarks, and listening stats across your own devices through your personal iCloud (Apple's iCloud Key-Value storage). This data goes only to your iCloud account. The developer has no server and never receives it. There is no account to create and no sign-in.
+- Syncs your playback progress, bookmarks, and listening stats across your own devices through your personal iCloud (Apple's iCloud Key-Value storage). This data goes only to your iCloud account. The developer never receives it. There is no account to create and no sign-in.
 
 ## Data stored on your device
 
 - **Settings:** your preferences (theme, language, playback options) stored in UserDefaults
 - **Bookmarks:** timestamps and notes you create, stored as a JSON file in the app's Documents folder
 - **Playback position:** which discourse you were listening to and where you stopped
-- **Listening stats:** how long you listen each day, used for the in-app stats and streak. From version 1.19.0 the app also keeps, only on this device, which talks you listened to on each day and at which hours of the day. It is used for your own listening summaries.
+- **Listening stats:** how long you listen each day, used for the in-app stats and streak. From version 1.19.0 the app also keeps, only on this device, which talks you listened to on each day and at which hours of the day. It is used for your own listening summaries. During 2026 it also keeps the list of talks you heard that year, so that your 2026 summary in January shows only 2026.
 - **Downloaded files:** audio files you choose to download, stored in the Documents folder (visible in Files app). These are not included in your iCloud backup, since they can be re-downloaded.
 - **List of talks:** the newest list the app has downloaded, with the time of its next check. It is not included in device backup, since it can be downloaded again.
 - **Optional tips:** verified StoreKit transaction IDs and their counted/revoked state, plus a device-local tip count, prevent duplicate counting. Tips unlock no content or features.
@@ -49,7 +49,7 @@ use ordinary device settings storage, which can be included in device backup.
 
 ## Network access
 
-The app connects to oshoworld.com and archive.org to download audio discourse files. It fetches transcripts from GitHub (raw.githubusercontent.com), or from the jsDelivr CDN (cdn.jsdelivr.net) when GitHub cannot be reached. That request names the transcript's file and carries nothing else about you: no cookie and no identifier. iCloud sync is handled by the operating system.
+The app connects to our own server on Cloudflare (osho-talks-audio.oshotalks.workers.dev), oshoworld.com and archive.org to download audio. A request to our server names the talk's file and carries nothing else about you: no cookie and no identifier. It fetches transcripts from GitHub (raw.githubusercontent.com), or from the jsDelivr CDN (cdn.jsdelivr.net) when GitHub cannot be reached. That request names the transcript's file and carries nothing else about you: no cookie and no identifier. iCloud sync is handled by the operating system.
 
 About once a day the app fetches the list of talks from GitHub (raw.githubusercontent.com), or from the jsDelivr CDN (cdn.jsdelivr.net) when GitHub cannot be reached. The request carries nothing about you or your listening: no cookie and no identifier. Like any web request, it shows that server your IP address and the version of the app. The developer does not receive it.
 
@@ -65,7 +65,7 @@ translated text. The developer does not receive the text or generated audio.
 
 ## Third-party services
 
-Oshoworld.com and archive.org host the audio files. GitHub and jsDelivr host the list of talks and the transcripts. Apple's iCloud service handles optional sync between your devices. TelemetryDeck receives the anonymous usage data described above. The app does not include advertising or tracking services.
+Cloudflare, oshoworld.com and archive.org host the audio files. GitHub and jsDelivr host the list of talks and the transcripts. Apple's iCloud service handles optional sync between your devices. TelemetryDeck receives the anonymous usage data described above. The app does not include advertising or tracking services.
 
 Optional tips and yearly support use Apple's StoreKit in-app purchases. Apple
 handles payment, subscription renewals and cancellations. The app records tip
