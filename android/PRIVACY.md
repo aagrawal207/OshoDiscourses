@@ -37,7 +37,7 @@ To learn which features and talks people use, and what to improve, the app sends
 
 Sync is off until you tap the Sync row in Settings and allow access. The app then asks Google only for the `drive.appdata` permission. With it, the app can see and change only its own hidden file in your Drive. It cannot see any of your other files.
 
-The file contains your recent playback positions and durations, finished and recently played talks, play history, bookmarks, daily listening time, download history and transcript reading positions. Settings stay on the device. The file goes only to your Google Drive; the developer never receives it.
+The file contains your recent playback positions and durations, finished and recently played talks, play history, favourites, bookmarks, daily listening time, download history and transcript reading positions. Settings stay on the device. The file goes only to your Google Drive; the developer never receives it.
 
 To stop syncing, use Settings > Sync in the app. To delete the file, open Google Drive > Settings > Manage apps > Osho Talks > Options > Delete hidden app data.
 
